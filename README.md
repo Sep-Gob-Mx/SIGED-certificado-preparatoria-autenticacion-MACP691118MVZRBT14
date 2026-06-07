@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MACP691118MVZRBT14
+MACP691118MVZRBT14
